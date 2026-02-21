@@ -1,0 +1,29 @@
+#btn,
+#btn-1,
+#btn-2,
+#btn-3 {
+  width: auto;
+  height: 30px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: lightgreen;
+}
+#text-box {
+  border-radius: 7px;
+  background-color: lightblue;
+}
+.pera {
+  border: lightsalmon 2px solid;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: bisque;
+}
+#input-area,
+#input-area2,
+#input-area-3 {
+  height: 25px;
+  border: 2px solid blue;
+  border-radius: 6px;
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event-Buble</title>
+
+    <style>
+      #p-text {
+        border: blue 2px solid;
+        margin: 30px;
+        padding: 35px;
+      }
+      #section-div {
+        border: red 2px solid;
+        margin: 50px;
+      }
+      #main-container {
+        border: green 2px solid;
+        margin: 90px;
+      }
+    </style>
+  </head>
+  <body>
+    <section id="main-container">
+      <div id="section-div">
+        <p id="p-text">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non beatae
+          illum velit provident, expedita nulla deserunt commodi in quibusdam
+          dolores labore dolorum magnam tempore, error odio obcaecati possimus
+          doloribus voluptates cumque ut temporibus. Odio recusandae aliquam
+          sint eum dignissimos?
+        </p>
+      </div>
+    </section>
+
+    <script>
+      document.getElementById("p-text").addEventListener("click", function () {
+        console.log("P text Clicked");
+      });
+      document
+        .getElementById("section-div")
+        .addEventListener("click", function () {
+          console.log("Div section clicked");
+        });
+
+      document
+        .getElementById("main-container")
+        .addEventListener("click", function () {
+          console.log(" Main section clicked ");
+        });
+    </script>
+  </body>
+</html>
